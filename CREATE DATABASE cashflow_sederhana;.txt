@@ -1,0 +1,12 @@
+CREATE DATABASE cashflow_sederhana;
+
+USE cashflow_sederhana;
+
+CREATE TABLE transaksi (
+    id INT AUTO_INCREMENT PRIMARY KEY,
+    tanggal DATE NOT NULL,
+    jenis ENUM('Masuk', 'Keluar') NOT NULL,
+    keterangan VARCHAR(255) NOT NULL,
+    jumlah DECIMAL(15, 2) NOT NULL,
+    waktu_input TIMESTAMP DEFAULT CURRENT_TIMESTAMP
+);
